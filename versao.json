@@ -1,12 +1,12 @@
 {
-  "versao": "0.5.4",
+  "versao": "0.5.5",
   "data": "23/12/2026",
   "tamanho": "1,2 GB",
-  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.4/jogo-windows.zip",
+  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.5/jogo-windows.zip",
   "novidades": [
-    "O botão JOGAR procura outras pessoas online antes de chamar os bots",
-    "Skate e deslizada com movimento novo",
-    "Bots não ficam mais presos no cenário",
-    "Mais FPS durante o combate"
+    "Toda partida online contra outros jogadores conta para o ranking (1x1, 2x2 e 4x4)",
+    "O dash tem botão próprio: Q no teclado, R3 no controle",
+    "Dá para jogar com controle e trocar os botões dele",
+    "Pernas corrigidas ao pular no fim do dash com arma na mão"
   ]
 }
