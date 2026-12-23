@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Baixar o jogo</title>
+<meta name="description" content="Baixe a versão mais nova do jogo para Windows.">
+<meta name="theme-color" content="#2a0a1c">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rye&family=Rubik:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:dark;--fundo:#2a0a1c;--vinho:#7d1230;--creme:#fbe9cf;--ouro:#f6b84a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--fundo);color:var(--creme);font:17px/1.55 Rubik,system-ui,sans-serif}
+main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);min-height:100vh}
+.arte{background:url(fundo.jpg) 27% 20%/cover;min-height:340px}
+.painel{padding:clamp(28px,5vw,72px);align-self:center;max-width:680px}
+h1{font:400 clamp(34px,4.2vw,52px)/1.08 Rye,Georgia,serif;margin:0 0 16px;text-wrap:balance}
+h2{font-size:20px;margin:36px 0 8px}
+p{margin:0 0 14px}
+.baixar{display:inline-block;margin:12px 0 10px;padding:17px 34px;border-radius:8px;background:var(--ouro);color:#2a0a1c;font-weight:700;font-size:20px;text-decoration:none}
+a.baixar:hover{background:#ffd07a}
+.baixar:focus-visible{outline:3px solid var(--creme);outline-offset:3px}
+.baixar:not([href]){background:var(--vinho);color:var(--creme)}
+.info{font-size:15px}
+.info a{color:inherit}
+ul,ol{margin:0;padding-left:22px}
+li{margin:5px 0}
+@media(max-width:760px){main{grid-template-columns:minmax(0,1fr)}.arte{min-height:44vh;background-position:30% 15%}.painel{padding:28px 20px 44px}}
+</style>
+</head>
+<body>
+<main>
+  <div class="arte" role="img" aria-label="Palhaço de cartola com um rifle no ombro, em frente a um circo iluminado à noite"></div>
+  <section class="painel">
+    <h1>Baixe o jogo para Windows</h1>
+    <p>Este link tem sempre a versão mais nova.</p>
+    <a class="baixar" id="baixar">Download em breve</a>
+    <p class="info" id="info"></p>
+
+    <h2>O que mudou nesta versão</h2>
+    <ul id="novidades"></ul>
+
+    <h2>Primeira vez</h2>
+    <ol>
+      <li>Baixe o zip e extraia em uma pasta.</li>
+      <li>Abra o jogo pelo arquivo .exe.</li>
+      <li>O Windows pode avisar que não conhece o programa. Para continuar, clique em Mais informações e em Executar assim mesmo.</li>
+    </ol>
+
+    <h2>Já tem o jogo?</h2>
+    <p>Feche o jogo, baixe de novo e extraia na mesma pasta, substituindo os arquivos. Seu progresso continua salvo.</p>
+    <p class="info">Windows 10 ou 11, 64 bits. Deixe 4 GB livres para baixar e extrair.</p>
+    <p class="info"><a href="licencas.txt">Licenças das bibliotecas</a></p>
+  </section>
+</main>
+<script>
+fetch('versao.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(v=>{
+  const b=document.getElementById('baixar');
+  if(/^https:\/\//.test(v.url)){b.href=v.url;b.textContent='Baixar versão '+v.versao}
+  document.getElementById('info').textContent='Versão '+v.versao+' de '+v.data+', '+v.tamanho;
+  for(const n of v.novidades){const li=document.createElement('li');li.textContent=n;document.getElementById('novidades').append(li)}
+}).catch(()=>{document.getElementById('info').textContent='Não deu para carregar a versão. Atualize a página.'});
+</script>
+</body>
+</html>
