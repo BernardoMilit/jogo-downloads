@@ -1,12 +1,12 @@
 {
-  "versao": "0.5.5",
+  "versao": "0.5.6",
   "data": "23/12/2026",
   "tamanho": "1,2 GB",
-  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.5/jogo-windows.zip",
+  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.6/jogo-windows.zip",
   "novidades": [
-    "Toda partida online contra outros jogadores conta para o ranking (1x1, 2x2 e 4x4)",
-    "O dash tem botão próprio: Q no teclado, R3 no controle",
-    "Dá para jogar com controle e trocar os botões dele",
-    "Pernas corrigidas ao pular no fim do dash com arma na mão"
+    "Corpo de todas as skins refeito: ombros, braços e pés mais proporcionais",
+    "Roupas com menos falhas e fotos novas das skins nos menus",
+    "Andar agachado com pistola ficou mais natural",
+    "Para jogar online, todos precisam estar na mesma versão"
   ]
 }
