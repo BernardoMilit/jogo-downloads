@@ -1,12 +1,13 @@
 {
-  "versao": "0.5.8",
+  "versao": "0.5.9",
   "data": "24/12/2026",
   "tamanho": "1,5 GB",
-  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.8/jogo-windows.zip",
+  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.9/jogo-windows.zip",
   "novidades": [
-    "Corrida das skins femininas corrigida: os braços ficam perto do corpo",
-    "As 10 armas do Circo do Caos foram redesenhadas com o palhaço",
-    "Roupas das skins masculinas agora balançam com o movimento",
+    "Skate: o pulo ganhou peso, com impulso nas pernas e amortecimento no pouso",
+    "Skate: subir e descer sem cruzar as pernas",
+    "Skate: a câmera não fecha mais de repente ao passar por postes e placas",
+    "Online: a arma dos outros jogadores aponta para onde o tiro vai",
     "Para jogar online, todos precisam estar na mesma versão"
   ]
 }
