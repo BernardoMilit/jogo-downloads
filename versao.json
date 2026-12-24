@@ -1,13 +1,17 @@
 {
-  "versao": "0.5.9",
+  "versao": "0.5.10",
   "data": "24/12/2026",
   "tamanho": "1,5 GB",
-  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.9/jogo-windows.zip",
+  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.10/jogo-windows.zip",
   "novidades": [
-    "Skate: o pulo ganhou peso, com impulso nas pernas e amortecimento no pouso",
-    "Skate: subir e descer sem cruzar as pernas",
-    "Skate: a câmera não fecha mais de repente ao passar por postes e placas",
-    "Online: a arma dos outros jogadores aponta para onde o tiro vai",
+    "Caixas: loja, abertura e modelos 3D novos, com giro no estilo roleta",
+    "Caixas: abrem com muito mais FPS, principalmente nos gráficos Baixo",
+    "Loja: trocar de skin não trava mais",
+    "Controle: assistência de mira mais forte",
+    "Ranking: se o adversário sai da partida, a vitória é de quem ficou",
+    "Código de presente: animação mostrando o que você ganhou",
+    "Miras 2x e 4x: menos tremor ao atirar de longe",
+    "Online: mais proteção contra trapaças",
     "Para jogar online, todos precisam estar na mesma versão"
   ]
 }
