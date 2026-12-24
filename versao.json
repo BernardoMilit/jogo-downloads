@@ -1,12 +1,13 @@
 {
-  "versao": "0.5.6",
-  "data": "23/12/2026",
-  "tamanho": "1,2 GB",
-  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.6/jogo-windows.zip",
+  "versao": "0.5.7",
+  "data": "24/12/2026",
+  "tamanho": "1,5 GB",
+  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.7/jogo-windows.zip",
   "novidades": [
-    "Corpo de todas as skins refeito: ombros, braços e pés mais proporcionais",
-    "Roupas com menos falhas e fotos novas das skins nos menus",
-    "Andar agachado com pistola ficou mais natural",
+    "11 skins ganharam versão feminina: comprou uma, leva a masculina e a feminina",
+    "Lenda T1 refeita, masculina e feminina",
+    "Nova animação de compra com os dois personagens",
+    "Paredes de gel temáticas: 3 novas e 4 redesenhadas",
     "Para jogar online, todos precisam estar na mesma versão"
   ]
 }
