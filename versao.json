@@ -1,13 +1,12 @@
 {
-  "versao": "0.5.7",
+  "versao": "0.5.8",
   "data": "24/12/2026",
   "tamanho": "1,5 GB",
-  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.7/jogo-windows.zip",
+  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.8/jogo-windows.zip",
   "novidades": [
-    "11 skins ganharam versão feminina: comprou uma, leva a masculina e a feminina",
-    "Lenda T1 refeita, masculina e feminina",
-    "Nova animação de compra com os dois personagens",
-    "Paredes de gel temáticas: 3 novas e 4 redesenhadas",
+    "Corrida das skins femininas corrigida: os braços ficam perto do corpo",
+    "As 10 armas do Circo do Caos foram redesenhadas com o palhaço",
+    "Roupas das skins masculinas agora balançam com o movimento",
     "Para jogar online, todos precisam estar na mesma versão"
   ]
 }
