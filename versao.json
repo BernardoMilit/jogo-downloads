@@ -1,9 +1,10 @@
 {
-  "versao": "0.5.11",
+  "versao": "0.5.12",
   "data": "25/12/2026",
   "tamanho": "1,5 GB",
-  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.11/jogo-windows.zip",
+  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.12/jogo-windows.zip",
   "novidades": [
+    "Gelo: no máximo 4 de pé por pessoa, em todos os modos; ao colocar o 5º, o mais antigo quebra",
     "Personalizadas: sala privada com um amigo pela internet, sem precisar de outro programa",
     "Modos da sala: X1 Normal, Só Headshot, Gel Infinito e Mapa Reduzido, com mapa, rodadas e tempo à escolha",
     "Amigos: adicione pelo apelido ou ID, chame para o grupo e procurem 2x2 ou 4x4 no mesmo time",
