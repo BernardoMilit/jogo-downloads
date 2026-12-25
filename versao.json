@@ -1,17 +1,16 @@
 {
-  "versao": "0.5.10",
-  "data": "24/12/2026",
+  "versao": "0.5.11",
+  "data": "25/12/2026",
   "tamanho": "1,5 GB",
-  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.10/jogo-windows.zip",
+  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.11/jogo-windows.zip",
   "novidades": [
-    "Caixas: loja, abertura e modelos 3D novos, com giro no estilo roleta",
-    "Caixas: abrem com muito mais FPS, principalmente nos gráficos Baixo",
-    "Loja: trocar de skin não trava mais",
-    "Controle: assistência de mira mais forte",
-    "Ranking: se o adversário sai da partida, a vitória é de quem ficou",
-    "Código de presente: animação mostrando o que você ganhou",
-    "Miras 2x e 4x: menos tremor ao atirar de longe",
-    "Online: mais proteção contra trapaças",
+    "Personalizadas: sala privada com um amigo pela internet, sem precisar de outro programa",
+    "Modos da sala: X1 Normal, Só Headshot, Gel Infinito e Mapa Reduzido, com mapa, rodadas e tempo à escolha",
+    "Amigos: adicione pelo apelido ou ID, chame para o grupo e procurem 2x2 ou 4x4 no mesmo time",
+    "Perfil: veja o perfil dos seus amigos",
+    "Curtir: agora também dá para curtir quem você está assistindo",
+    "Miras: cabelo e capa não ficam mais na frente",
+    "Picadeiro: saíram as cordas em volta da lona",
     "Para jogar online, todos precisam estar na mesma versão"
   ]
 }
