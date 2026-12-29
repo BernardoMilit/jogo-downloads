@@ -1,13 +1,14 @@
 {
-  "versao": "0.5.14",
+  "versao": "0.5.15",
   "data": "29/12/2026",
   "tamanho": "1,5 GB",
-  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.14/jogo-windows.zip",
+  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.15/jogo-windows.zip",
   "novidades": [
-    "Mais FPS nos dois mapas, com o mesmo visual e quedas menores no combate",
-    "Partida: informações da tela com visual novo",
-    "Loja da preparação refeita, com ícones 3D",
-    "Subidas: escada até o sótão do celeiro e até a laje do açougue",
+    "Mochila com visual novo: ilustrações 3D, loot próximo e detalhes de cada item",
+    "Mira: encaixe dentro da arma, arraste para pôr, tirar ou jogar no chão",
+    "Colete e capacete com cores novas; nível 3 em branco e dourado",
+    "Menu: partidas personalizadas na escolha de modo",
+    "Tela de carregamento e fotos dos mapas refeitas",
     "Para jogar online, todos precisam estar na mesma versão"
   ]
 }
