@@ -1,14 +1,14 @@
 {
-  "versao": "0.5.15",
+  "versao": "0.5.16",
   "data": "29/12/2026",
   "tamanho": "1,5 GB",
-  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.15/jogo-windows.zip",
+  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.16/jogo-windows.zip",
   "novidades": [
-    "Mochila com visual novo: ilustrações 3D, loot próximo e detalhes de cada item",
-    "Mira: encaixe dentro da arma, arraste para pôr, tirar ou jogar no chão",
-    "Colete e capacete com cores novas; nível 3 em branco e dourado",
-    "Menu: partidas personalizadas na escolha de modo",
-    "Tela de carregamento e fotos dos mapas refeitas",
+    "Bairro com visual novo: morros de mata, caminhos de terra, paredes e asfalto gastos",
+    "O mapa Picadeiro Perdido agora se chama Circo do Caos",
+    "Fim de tarde com cor nova, menos amarelo",
+    "Varais com roupas nos dois mapas",
+    "Parede de gel: só sobe quem põe o próprio gel pulando",
     "Para jogar online, todos precisam estar na mesma versão"
   ]
 }
