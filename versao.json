@@ -1,12 +1,11 @@
 {
-  "versao": "0.5.19",
+  "versao": "0.5.20",
   "data": "30/12/2026",
   "tamanho": "1,5 GB",
-  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.19/jogo-windows.zip",
+  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.20/jogo-windows.zip",
   "novidades": [
-    "Botão de denunciar no fim da partida e ao assistir um aliado",
-    "Tela de fim de partida nova, com as duas equipes lado a lado",
-    "Aviso com motivo e prazo para conta banida",
+    "A denúncia agora leva os dados da partida para a nossa análise",
+    "Correções internas",
     "Para jogar online, todos precisam estar na mesma versão"
   ]
 }
