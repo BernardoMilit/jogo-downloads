@@ -1,12 +1,13 @@
 {
-  "versao": "0.5.17",
+  "versao": "0.5.18",
   "data": "30/12/2026",
   "tamanho": "1,5 GB",
-  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.17/jogo-windows.zip",
+  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.18/jogo-windows.zip",
   "novidades": [
-    "Skate: troca de base nova, sem pulinho, com um pé de cada vez",
-    "Skate: com a prancha ao contrário, ele troca de base e anda para onde você olha",
-    "Personagens masculinos um pouco mais finos",
+    "Circo do Caos: 6 monociclos para andar pelo mapa",
+    "Gráfico novo \"Massinha\", mais leve que o Baixo, para PCs fracos (nos Ajustes)",
+    "O lobby usa bem menos memória da placa de vídeo",
+    "Sair da conta agora encerra o acesso também no servidor",
     "Para jogar online, todos precisam estar na mesma versão"
   ]
 }
