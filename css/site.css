@@ -131,7 +131,7 @@ svg{fill:currentColor;flex:none}
 
 /* Download */
 .download{position:relative;isolation:isolate;display:flex;justify-content:flex-end;padding:clamp(60px,7vw,130px) calc(var(--lado) + 1vw);border-top:1px solid var(--vermelho);overflow:hidden}
-.download::before{content:"";position:absolute;inset:0;z-index:-3;background:url(../img/palhaco.webp) 0 22%/cover;transform-origin:30% 30%;animation:respira 16s ease-in-out infinite alternate}
+.download::before{content:"";position:absolute;inset:0;z-index:-3;background:url(../img/palhaco.jpg) 0 22%/cover;transform-origin:30% 30%;animation:respira 16s ease-in-out infinite alternate}
 .download::after{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,#08040500 30%,#080405e0 58%,#080405f5)}
 @keyframes respira{to{transform:scale(1.070)}}
 .painel{width:min(46%,620px)}
