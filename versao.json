@@ -1,14 +1,21 @@
 {
-  "versao": "0.5.21",
+  "versao": "0.5.22",
   "data": "30/12/2026",
-  "tamanho": "1,5 GB",
-  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.21/jogo-windows.zip",
+  "tamanho": "launcher de 2 MB",
+  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/launcher-v1.0.0/BetrayBattleLauncher.exe",
   "novidades": [
-    "Denuncie no meio da partida: segure P e clique na bandeira",
-    "Placar do P com visual novo",
-    "Dash de lado: funciona só com A ou só com D, com a perna certa na frente",
-    "Corrigido o boneco que se dobrava ao atirar de lado com a pistola",
-    "Casas do Bairro com a pintura limpa de volta",
+    "Launcher novo: instala o jogo e baixa só o que mudou",
+    "O jogo avisa no lobby quando sai versão nova",
+    "Ícone novo do jogo",
     "Para jogar online, todos precisam estar na mesma versão"
-  ]
+  ],
+  "manifesto": {
+    "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.22/jogo-0.5.22.manifesto",
+    "sha256": "b6c8e2c46ff05f82dbb83f82e395bec6a951a4723b00e30873e17936351c0d30"
+  },
+  "launcher": {
+    "versao": "1.0.0",
+    "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/launcher-v1.0.0/BetrayBattleLauncher.exe",
+    "sha256": "50bdc916bca71f9f1ef00792e1ae118f43cdb3aa1bddbef603a06e93e1132362"
+  }
 }
