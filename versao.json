@@ -1,11 +1,14 @@
 {
-  "versao": "0.5.20",
+  "versao": "0.5.21",
   "data": "30/12/2026",
   "tamanho": "1,5 GB",
-  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.20/jogo-windows.zip",
+  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.21/jogo-windows.zip",
   "novidades": [
-    "A denúncia agora leva os dados da partida para a nossa análise",
-    "Correções internas",
+    "Denuncie no meio da partida: segure P e clique na bandeira",
+    "Placar do P com visual novo",
+    "Dash de lado: funciona só com A ou só com D, com a perna certa na frente",
+    "Corrigido o boneco que se dobrava ao atirar de lado com a pistola",
+    "Casas do Bairro com a pintura limpa de volta",
     "Para jogar online, todos precisam estar na mesma versão"
   ]
 }
