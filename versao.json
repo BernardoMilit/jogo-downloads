@@ -1,14 +1,12 @@
 {
-  "versao": "0.5.16",
-  "data": "29/12/2026",
+  "versao": "0.5.17",
+  "data": "30/12/2026",
   "tamanho": "1,5 GB",
-  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.16/jogo-windows.zip",
+  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.17/jogo-windows.zip",
   "novidades": [
-    "Bairro com visual novo: morros de mata, caminhos de terra, paredes e asfalto gastos",
-    "O mapa Picadeiro Perdido agora se chama Circo do Caos",
-    "Fim de tarde com cor nova, menos amarelo",
-    "Varais com roupas nos dois mapas",
-    "Parede de gel: só sobe quem põe o próprio gel pulando",
+    "Skate: troca de base nova, sem pulinho, com um pé de cada vez",
+    "Skate: com a prancha ao contrário, ele troca de base e anda para onde você olha",
+    "Personagens masculinos um pouco mais finos",
     "Para jogar online, todos precisam estar na mesma versão"
   ]
 }
