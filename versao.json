@@ -1,13 +1,12 @@
 {
-  "versao": "0.5.18",
+  "versao": "0.5.19",
   "data": "30/12/2026",
   "tamanho": "1,5 GB",
-  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.18/jogo-windows.zip",
+  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.19/jogo-windows.zip",
   "novidades": [
-    "Circo do Caos: 6 monociclos para andar pelo mapa",
-    "Gráfico novo \"Massinha\", mais leve que o Baixo, para PCs fracos (nos Ajustes)",
-    "O lobby usa bem menos memória da placa de vídeo",
-    "Sair da conta agora encerra o acesso também no servidor",
+    "Botão de denunciar no fim da partida e ao assistir um aliado",
+    "Tela de fim de partida nova, com as duas equipes lado a lado",
+    "Aviso com motivo e prazo para conta banida",
     "Para jogar online, todos precisam estar na mesma versão"
   ]
 }
