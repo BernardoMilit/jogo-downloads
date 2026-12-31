@@ -1,10 +1,11 @@
 {
-  "versao": "0.5.24",
+  "versao": "0.5.25",
   "data": "31/12/2026",
   "tamanho": "launcher de 2 MB",
   "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/launcher-v1.0.0/BetrayBattleLauncher.exe",
   "novidades": [
     "Launcher novo: instala o jogo e baixa só o que mudou",
+    "O nome certo em tudo: Betray Battle",
     "Lobby novo e todas as telas no mesmo visual",
     "Chat do grupo e música nova no lobby",
     "Passe de Batalha com tela nova",
@@ -13,8 +14,8 @@
     "Para jogar online, todos precisam estar na mesma versão"
   ],
   "manifesto": {
-    "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.24/jogo-0.5.24.manifesto",
-    "sha256": "f740c3ebb37657ce6ee4ef42ad5e3ee68957bc45c695e6a2184c692e1eafd70e"
+    "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.25/jogo-0.5.25.manifesto",
+    "sha256": "a82eb36ac7d7f9e5a6b0947d577b85dadf2613c99bb9c92b1285ad75951d62ee"
   },
   "launcher": {
     "versao": "1.0.0",
