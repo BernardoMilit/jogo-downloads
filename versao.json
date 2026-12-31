@@ -1,9 +1,10 @@
 {
   "versao": "0.5.23",
   "data": "30/12/2026",
-  "tamanho": "1,5 GB",
-  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.23/jogo-windows.zip",
+  "tamanho": "launcher de 2 MB",
+  "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/launcher-v1.0.0/BetrayBattleLauncher.exe",
   "novidades": [
+    "Launcher novo: instala o jogo e baixa só o que mudou",
     "Palhaço novo na tela de abertura",
     "O jogo avisa no lobby quando sai versão nova",
     "Ícone novo do jogo",
