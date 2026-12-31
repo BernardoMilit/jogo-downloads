@@ -1,10 +1,11 @@
 {
-  "versao": "0.5.26",
+  "versao": "0.5.27",
   "data": "31/12/2026",
   "tamanho": "1,5 GB",
   "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.26/jogo-windows.zip",
   "novidades": [
     "O jogo agora se atualiza sozinho: é só clicar em ATUALIZAR no lobby",
+    "Correções: nome e contorno dos aliados, barra de vida ao assistir, gel e celeiro do Circo",
     "O nome certo em tudo: Betray Battle",
     "Lobby novo e todas as telas no mesmo visual",
     "Chat do grupo e música nova no lobby",
@@ -13,5 +14,11 @@
     "ID de jogador curto, com 7 números",
     "Para jogar online, todos precisam estar na mesma versão"
   ],
-  "atualizacoes": {}
+  "atualizacoes": {
+    "0.5.26": {
+      "url": "https://github.com/BernardoMilit/jogo-downloads/releases/download/v0.5.27/atualizacao-0.5.26-para-0.5.27.pck",
+      "sha256": "78481288f4df511acb6c6f563c66a0ba307027848b2646985849457f9322b7da",
+      "bytes": 659424
+    }
+  }
 }
